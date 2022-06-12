@@ -151,6 +151,8 @@
 
 [連結](https://github.com/ccccourse/wp110b/issues)
 
+* 資料內容參考 [html菜鳥教程](https://www.runoob.com/html/html-tutorial.html)，程式碼為個人編寫
+
 
 
 
