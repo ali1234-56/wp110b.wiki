@@ -16,7 +16,7 @@
 
 ```
 
-css編輯主要由兩個結構組成，分別為更改的項目稱為**"選擇器"**舉例為h，另外一個就是更改地內容舉例為colar，最後以 **;** 當結尾
+css編輯主要由兩個結構組成，分別為更改的項目稱為**選擇器**舉例為h，另外一個就是更改地內容舉例為colar，最後以 **;** 當結尾
 
 ```h{colar : "blue"};```
 
@@ -56,6 +56,79 @@ css編輯主要由兩個結構組成，分別為更改的項目稱為**"選擇�
 CSS盒模型本質上是一個盒子，封裝周圍的HTML元素，它包括：**邊距**，**邊框**，**填充**，和**實際內容**。
 
 盒子模型允許我們在其它元素和周圍元素邊框之間的空間放置元素。
+
+### border
+
+使用```{border-style:效果;}```可以在周圍增加邊框的效果
+
+效果有以下幾個
+
+```{border-style:dotted;}:定義一個點線邊框```
+
+```{border-style:dashed;}:定義一個虛線邊框```
+
+```{border-style:solid;}:定義一個實線邊框```
+
+```{border-style:double;}:定義兩個邊框```
+
+```{border-style:groove;}:定義3D**溝槽邊框**(效果取決於邊框的顏色值)```
+
+```{border-style:ridge;}:定義3D**脊邊框**(效果取決於邊框的顏色值)```
+
+```{border-style:inset;}:定義一個3D的**嵌入邊框**(效果取決於邊框的顏色值)```
+
+```{border-style:outset;}:定義一個3D**突出邊框**(效果取決於邊框的顏色值)```
+
+### margin
+
+改變元素的上，下，左，右邊距
+
+```{margin-top:值;}```
+```{margin-bottom:值;}```
+```{margin-right:值;}```
+```{margin-left:值;}```
+
+### padding
+
+padding類似於margin，如果要改變元素的上，下，左，右填充，方法與前者類似
+
+```{padding-top:值;}```
+```{padding-bottom:值;}```
+```{padding-right:值;}```
+```{padding-left:值;}```
+
+## 定位
+
+### static
+
+即沒有定位，遵循正常的文檔流對象，靜態定位的元素**不會受到 top, bottom, left, right影響**
+
+### fixed
+
+```{position: static;}```
+
+元素的位置相對於瀏覽器窗口是**固定位置**，所以呢要給它方向的定位
+
+    ```{ position:fixed;
+         top:數值;
+         right:數值; }```
+
+### relative
+
+相對定位元素的定位是相對其正常位置(就是原本的位置靠近某邊)
+
+    ```{ position:relative;
+         right:數值; }```
+
+### absolute
+
+絕對精確定位元素的位置
+
+    ```{ position:absolute;
+         top:數值;
+         right:數值; }```
+
+### sticky
 
 
 
