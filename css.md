@@ -105,30 +105,35 @@ padding類似於margin，如果要改變元素的上，下，左，右填充，�
 
 ### fixed
 
-```{position: static;}```
+``` {position: static;} ```
 
 元素的位置相對於瀏覽器窗口是**固定位置**，所以呢要給它方向的定位
 
-    ```{ position:fixed;
+    ``` { position:fixed;
          top:數值;
-         right:數值; }```
+         right:數值; } ```
 
 ### relative
 
 相對定位元素的定位是相對其正常位置(就是原本的位置靠近某邊)
 
-    ```{ position:relative;
-         right:數值; }```
+    ``` { position:relative;
+         right:數值; } ```
 
 ### absolute
 
 絕對精確定位元素的位置
 
-    ```{ position:absolute;
+    ``` { position:absolute;
          top:數值;
-         right:數值; }```
+         right:數值;  } ```
 
 ### sticky
+
+ 使用 ```{position: sticky;
+         top:數值;
+         right:數值;
+                           } ```可以使其物件定位在網頁的一個位置，隨著網頁的拖拉該物件還是處在相同的位置
 
 
 
