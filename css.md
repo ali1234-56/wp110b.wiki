@@ -6,7 +6,7 @@
 
 
 ***
-## css的打法
+## css的連接打法
 
 前面由html裡的**id**和**cals**s作為選擇器(**id屬性不可以數字開頭，數字開頭的ID在 Mozilla/Firefox 瀏覽器中不起作用**)，再由下面的方式使html連結css
 ```
