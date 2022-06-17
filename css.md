@@ -135,7 +135,7 @@ padding類似於margin，如果要改變元素的上，下，左，右填充，�
          right:數值;
                            } ```可以使其物件定位在網頁的一個位置，隨著網頁的拖拉該物件還是處在相同的位置
 
-* 資料內容參考 [html菜鳥教程](https://www.runoob.com/html/html-tutorial.html)，程式碼為個人編寫
+
 
 
 
